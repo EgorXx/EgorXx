@@ -18,6 +18,13 @@ Bot Service + Scrapper Service, асинхронная коммуникация 
 
 ---
 
+**[SDevPoint](https://github.com/EgorXx/SDevPoint)**  
+Платформа для обмена знаниями между разработчиками.
+Публикация статей в Markdown и кейсов «проблема — решение», модерация контента, AI-суммаризация через DeepSeek/OpenRouter, кэширование и rate limiting через Redis, email-верификация, Docker-деплой.
+`Spring Boot` `Spring Security` `PostgreSQL` `Redis` `Docker` `OkHttp`
+
+---
+
 **[TourGuRu](https://github.com/EgorXx/TrourGuRu)**  
 Веб-приложение для поиска путешествий — намеренно написан без фреймворков.  
 Паттерн MVC на чистых Java Servlets, слой доступа к данным на JDBC, управление сессиями, деплой WAR-артефакта в Tomcat.  
